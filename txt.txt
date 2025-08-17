@@ -1,0 +1,3 @@
+Dynamic line rating based of metrological parameters and line parameters using IEEE 738-2012
+
+article: https://www.sciencedirect.com/science/article/abs/pii/S0378779624011751
